@@ -2,10 +2,6 @@
 <h3 align="center">A Static Website, Based on Flask for my Hack Club!</h3>
 <p align="center">Created by Jacob Navaratne</p>
 
-<p align="center">
-  <img alt="Produced for Hack Club" src="https://img.shields.io/badge/Hack_Club-Funded-ec3750?style=for-the-badge&logo=hackclub&logoColor=ec3750"></img>
-</p>
-
 ## Why?
 If it wasn't clear already, I spent almost 10 hours on this project. But now you know. This project had 2 main reasons. First, I noticed that I wanted a website for my Hack Club. It is very useful, and helps others at my school. The second was that I wanted the Macondo Gold!!!!! 
 
