@@ -2,6 +2,11 @@
 <h3 align="center">A Static Website, Based on Flask for my Hack Club!</h3>
 <p align="center">Created by Jacob Navaratne</p>
 
+## MACONDO INFORMATION AND FRAUD SQUAD INFORMATION
+On my Hackatime, it appears 6 minutes to typing to Qwen has been recorded. This is **NOT** intensional. I can't seem to do much about it. I am not sure if the AI coding time part of Hackatime is also an issue - but I have contact Fraud Squad about this - and I was redirected to the Hackatime Help area - where I submitted my ticket and am currently waiting for a response. 
+
+I have been told it is a good idea to explain this in my README.md 
+
 ## Why?
 If it wasn't clear already, I spent almost 10 hours on this project. But now you know. This project had 2 main reasons. First, I noticed that I wanted a website for my Hack Club. It is very useful, and helps others at my school. The second was that I wanted the Macondo Gold!!!!! 
 
