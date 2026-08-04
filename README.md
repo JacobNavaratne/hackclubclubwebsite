@@ -28,7 +28,7 @@ Before you panic, please do not worry. The copied code is from my other project,
 
 ## To Start Server on Nest
 
-Run:
+In your terminal, run (you need to have Git and Python preinstalled):
 
 `git clone https://github.com/smartsparkcoding/hackclubclubwebsite`
 `cd ~/hackclubclubwebsite`
