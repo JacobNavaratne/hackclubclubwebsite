@@ -2,9 +2,10 @@
 <h3 align="center">A Static Website, Based on Flask for my Hack Club!</h3>
 <p align="center">Created by Jacob Navaratne</p>
 
-<p align="center">
-  <img alt="Produced for Hack Club" src="https://img.shields.io/badge/Hack_Club-Funded-ec3750?style=for-the-badge&logo=hackclub&logoColor=ec3750"></img>
-</p>
+## MACONDO INFORMATION AND FRAUD SQUAD INFORMATION
+On my Hackatime, it appears 6 minutes to typing to Qwen has been recorded. This is **NOT** intensional. I can't seem to do much about it. I am not sure if the AI coding time part of Hackatime is also an issue - but I have contact Fraud Squad about this - and I was redirected to the Hackatime Help area - where I submitted my ticket and am currently waiting for a response. 
+
+I have been told it is a good idea to explain this in my README.md 
 
 ## Why?
 If it wasn't clear already, I spent almost 10 hours on this project. But now you know. This project had 2 main reasons. First, I noticed that I wanted a website for my Hack Club. It is very useful, and helps others at my school. The second was that I wanted the Macondo Gold!!!!! 
@@ -24,6 +25,18 @@ If it wasn't clear already, I spent almost 10 hours on this project. But now you
 ## Copied Code
 
 Before you panic, please do not worry. The copied code is from my other project, Club Tracker. This is mainly for the HCB stuff! Everything is made by me. 
+
+## To Start Server on Nest
+
+In your terminal, run (you need to have Git and Python preinstalled):
+
+`git clone https://github.com/smartsparkcoding/hackclubclubwebsite`
+`cd ~/hackclubclubwebsite`
+`git pull`
+`python3 -m venv venv`
+`source venv/bin/activate`
+`pip install -r requirements.txt` (install dependancies)
+`python3 app.py`
 
 ## AI Declaration
 
