@@ -1,62 +1,65 @@
-{% extends "base.html" %}
-
-{% block title %}
-Home - Hack Club
-{% endblock %}
-
-{% block css %}
-<link rel="stylesheet" href="{{ url_for('static', filename='home.css') }}">
-{% endblock %}
-
-{% block content %}
+{% extends "base.html" %} {% block title %} Home - Hack Club {% endblock %} {%
+block css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='home.css') }}" />
+{% endblock %} {% block content %}
 
 <section class="section">
-    <div class="container">
-        <h2>Ashford School Hack Club</h2>
-        <p>
-            An after-school club where we learn to code and build things together.
-            We meet on Thursdays, 4:00 – 5:30pm. Open to all year groups, no experience needed.
-        </p>
-        <p style="margin-top: 18px;">
-            <a href="/socsGuide">How to join</a> &nbsp;·&nbsp;
-            <a href="/showcase">Projects</a> &nbsp;·&nbsp;
-            <a href="/about">About</a>
-        </p>
+  <div class="container">
+    <h2>Ashford School Hack Club</h2>
+    <p>
+      An after-school club where we learn to code and build things together. We
+      meet on Thursdays, 4:00 to 5:30pm. Open to Year 9 and above, no experience
+      needed.
+    </p>
+    <div class="guide-links">
+      <a href="/socsGuide">How to join</a>
+      <a href="/showcase">Projects</a>
+      <a href="/about">About</a>
     </div>
+  </div>
 </section>
 
 <section class="section alt">
-    <div class="container">
-        <h2>What we do</h2>
-        <div class="cards">
-            <div class="card">
-                <h3>Learn</h3>
-                <p>Work through short tutorials on websites, games, and Python. Help is always around if you get stuck.</p>
-            </div>
-            <div class="card">
-                <h3>Build</h3>
-                <p>Make something of your own each term and ship it — a site, a game, a tool, whatever you want to try.</p>
-            </div>
-            <div class="card">
-                <h3>Share</h3>
-                <p>Show what you made, get feedback, and see what other people in the club and in Hack Club are building.</p>
-            </div>
-        </div>
+  <div class="container">
+    <h2>What we do</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Learn</h3>
+        <p>
+          Work through short tutorials on websites, games, and Python. Help is
+          always around if you get stuck.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Build</h3>
+        <p>
+          Make something of your own each term and ship it — a site, a game, a
+          tool, whatever you want to try.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Share</h3>
+        <p>
+          Show what you made, get feedback, and see what other people in the
+          club and in Hack Club are building.
+        </p>
+      </div>
     </div>
+  </div>
 </section>
 
 <section class="section">
-    <div class="container">
-        <h2>When and where</h2>
-        <p>
-            Thursdays, 4:00 – 5:30pm during term time.
-            Sign up on SOCS under Activities → Thursday → Hack Club.
-            If sign-ups are closed, speak to your form tutor.
-        </p>
-        <p style="margin-top: 16px;">
-            <a href="/socsGuide">Full joining guide →</a>
-        </p>
-    </div>
+  <div class="container">
+    <h2>When and where</h2>
+    <p>
+      Thursdays, 4:00 to 5:30pm during term time. Sign up on SOCS under
+      Activities → Thursday → Hack Club. If sign-ups are closed, speak to your
+      form tutor.
+    </p>
+    <p style="margin-top: 16px">
+      <a href="/socsGuide">Full joining guide →</a>
+    </p>
+  </div>
 </section>
 
 {% endblock %}

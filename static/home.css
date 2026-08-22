@@ -1,29 +1,50 @@
-/* homepage - kept minimal to match other pages */
+/* so you found the comment alexa told me to write constructive comments on the commit before this, but i want to leave an easter egg so here ig? yea so i reworked this, because i got ai to make it and it was bad so now i make it.  */
 
 .section h2 {
-    font-size: 2rem;
-    margin-bottom: 14px;
+  font-size: 2rem;
+  margin-bottom: 14px;
 }
 
 .section p {
-    max-width: 700px;
-    color: #333;
+  max-width: 700px;
+  color: #333;
 }
 
 .section a {
-    color: #ec3750;
-    text-decoration: none;
+  color: #ec3750;
+  text-decoration: none;
 }
 
 .section a:hover {
-    text-decoration: underline;
+  text-decoration: underline;
 }
 
 .cards {
-    margin-top: 28px;
+  margin-top: 28px;
 }
 
 .card p {
-    font-size: 0.98rem;
-    color: #555;
+  font-size: 0.98rem;
+  color: #555;
+}
+
+.guide-links {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.guide-links a {
+  text-decoration: none;
+  color: inherit;
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 2px solid #ec3750;
+  background: rgba(236, 55, 80, 0.1);
+  transition: 0.2s;
+}
+
+.guide-links a:hover {
+  background: rgba(236, 55, 80, 0.25);
 }
