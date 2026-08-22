@@ -1,255 +1,162 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Home - Hack Club</title>
 
-    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
-    <link rel="stylesheet" href="{{ url_for('static', filename='home.css') }}">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-</head>
-<body>
-
-<nav>
-    <div class="home-container">
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='styles.css') }}"
+    />
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='home.css') }}"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav>
+      <div class="home-container">
         <a class="nav-link" href="/">Home</a>
         <a class="nav-link" href="/about">About</a>
         <a class="nav-link" href="/showcase">Projects</a>
         <a class="nav-link" href="/socsGuide">Join</a>
         <a class="nav-link" href="/leadership">Team</a>
         <a class="nav-link" href="/finances">Finances</a>
-    </div>
-</nav>
+      </div>
+    </nav>
 
-<a href="https://hackclub.com/"><img style="position: absolute; top: 0; left: 10px; border: 0; width: 256px; z-index: 999;" src="https://assets.hackclub.com/flag-orpheus-top.svg" alt="Hack Club"/></a>
+    <a href="https://hackclub.com/"
+      ><img
+        style="
+          position: absolute;
+          top: 0;
+          left: 10px;
+          border: 0;
+          width: 256px;
+          z-index: 999;
+        "
+        src="https://assets.hackclub.com/flag-orpheus-top.svg"
+        alt="Hack Club"
+    /></a>
 
-<main>
-    <section class="home-hero">
+    <main>
+      <section class="home-hero">
         <div class="hero-grid"></div>
 
         <div class="hero-content">
-            <span class="hero-tag">ASHFORD SCHOOL HACK CLUB</span>
 
-            <h1 class="hero-title reveal">Build.
-                <span>Create.</span>
-                Inspire.
-            </h1>
+          <h1 class="hero-title reveal">
+            Ashford School
+            <span> Hack Club</span>
+          </h1>
 
-            <p class="hero-description reveal">
-                Join a community of students building websites, games,
-                AI projects and everything in between. Whether you've
-                never written a line of code or you've already built your
-                own apps, there's a place for you here.
-            </p>
+          <p class="hero-description reveal">
+            Welcome to our global community of coders and hackers, beginners to advanced. 
+          </p>
 
-            <div class="hero-buttons reveal">
-                <a href="/socsGuide" class="hero-button primary">Join Us</a>
-                <a href="/showcase" class="hero-button secondary">View Projects</a> 
-            </div>
+          <div class="hero-buttons reveal">
+            <a href="/socsGuide" class="hero-button primary">Join Us</a>
+            <a href="/showcase" class="hero-button secondary">View Projects</a>
+          </div>
         </div>
-    </section>
+      </section>
 
-    <section class="stats-section">
-        <div class="section-heading reveal">
-            <h2>What we've achieved</h2>
-            <p>Our members build incredible things every week.</p>
-        </div>
-
-        <div class="stats-grid">
-            <div class="stat-card reveal">
-                <h3 id="members-count">0</h3>
-                <p>Members</p>
-            </div>
-            <div class="stat-card reveal">
-                <h3 id="projects-count">0</h3>
-                <p>Projects</p>
-            </div>
-            <div class="stat-card reveal">
-                <h3 id="raised-count">£0</h3>
-                <p>Raised</p>
-            </div>
-            <div class="stat-card reveal">
-                <h3 id="events-count">0</h3>
-                <p>Events</p>
-            </div>
-        </div>
-    </section>
-
-    <section class="join-section">
+      <section class="join-section">
         <div class="join-content reveal">
-            <span class="hero-tag">WHY JOIN?</span>
-            <h2>Learn - Build - <span>Together</span></h2>
-            <p>Hack Club isn't another classroom. It's a place where students create things they're proud of, collaborate with friends and discover new technologies.</p>
-        </div>
-
-        <div class="reasons-grid">
-            <div class="reason-card reveal">
-                <i class="fa-solid fa-code"></i>
-                <h3>Learn to Code</h3>
-                <p>From HTML to Python to AI.</p>
-            </div>
-
-            <div class="reason-card reveal">
-                <i class="fa-solid fa-lightbulb"></i>
-                <h3>Build Projects</h3>
-                <p>Turn your ideas into real apps.</p>
-            </div>
-
-            <div class="reason-card reveal">
-                <i class="fa-solid fa-users"></i>
-                <h3>Meet Friends</h3>
-                <p>Work alongside other creators, like you.</p>
-            </div>
-
-            <div class="reason-card reveal">
-                <i class="fa-solid fa-rocket"></i>
-                <h3>Launch Ideas</h3>
-                <p>Build something you're proud of.</p>
-            </div>
-
-            <div class="reason-card reveal">
-                <i class="fa-solid fa-heart"></i>
-                <h3>Have Fun</h3>
-                <p>Coding is better, with friends.</p>
-            </div>
+          <span class="hero-tag">WHY JOIN?</span>
+          <h2>From Beginner to </span>Advanced</h2>
+          <p>
+            We aren't trying to bore you with yet another lesson! We want you, yes you, to learn how to code, make 3d models, and most importantly ship projecs and meet many new people, who started just like you.
+          </p>
         </div>
 
         <div class="join-cta reveal">
-            <h2>Ready to build something amazing?</h2>
-            <p>No experience required — just curiosity.</p>
-            <br>
-            <a href="/socsGuide" class="hero-button primary">Join Hack Club</a>
+          <h2>Ready to build something amazing?</h2>
+          <p>No experience required - we all start somewhere!</p>
+          <br />
+          <a href="/socsGuide" class="hero-button primary">Join Hack Club</a>
         </div>
-    </section>
-</main>
+      </section>
+    </main>
 
-<footer class="site-footer">
+    <footer class="site-footer">
+      <img
+        class="footer-illustration"
+        src="/static/assets/footer.webp"
+        alt=""
+      />
 
-
-    <img 
-    class="footer-illustration"
-    src="/static/assets/footer.webp"
-    alt="">
-
-
-
-    <div class="footer-container">
-
-
-
+      <div class="footer-container">
         <div class="footer-brand">
-
-
-            <img 
+          <img
             class="footer-logo"
             src="/static/assets/hackClubFlag.svg"
-            alt="Hack Club">
+            alt="Hack Club"
+          />
 
+          <p>For teens, by teens.</p>
 
+          <a href="tel:18556254225"> 1-855-625-HACK (call toll-free) </a>
 
-            <p>
-                For teens, by teens.
-            </p>
-
-
-            <a href="tel:18556254225">
-                1-855-625-HACK (call toll-free)
+          <div class="socials">
+            <a href="https://github.com/hackclub">
+              <i class="fa-brands fa-github"></i>
             </a>
 
+            <a href="https://youtube.com/@ashfordschool">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
 
+            <a href="https://instagram.com">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
 
-            <div class="socials">
-
-
-                <a href="https://github.com/hackclub">
-                    <i class="fa-brands fa-github"></i>
-                </a>
-
-
-                <a href="https://youtube.com/@ashfordschool">
-                    <i class="fa-brands fa-youtube"></i>
-                </a>
-
-
-                <a href="https://instagram.com">
-                    <i class="fa-brands fa-instagram"></i>
-                </a>
-
-
-                <a href="mailto:team@hackclub.com">
-                    <i class="fa-solid fa-envelope"></i>
-                </a>
-
-
-            </div>
-
-
+            <a href="mailto:team@hackclub.com">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+          </div>
         </div>
-
-
-
-
 
         <div class="footer-links">
+          <div>
+            <h3>Hack Club</h3>
 
+            <a href="https://hackclub.com/philosophy/">Philosophy</a>
+            <a href="https://hackclub.com/team/">Our Team & Board</a>
+            <a href="https://hackclub.com/jobs/">Jobs</a>
+            <a href="https://hackclub.com/branding/">Branding</a>
+            <a href="https://hackclub.com/press/">Press Inquiries</a>
+            <a href="https://hackclub.com/donate/">Donate</a>
+          </div>
 
+          <div>
+            <h3>This Club</h3>
 
-            <div>
-
-                <h3>Hack Club</h3>
-
-                <a href="https://hackclub.com/philosophy/">Philosophy</a>
-                <a href="https://hackclub.com/team/">Our Team & Board</a>
-                <a href="https://hackclub.com/jobs/">Jobs</a>
-                <a href="https://hackclub.com/branding/">Branding</a>
-                <a href="https://hackclub.com/press/">Press Inquiries</a>
-                <a href="https://hackclub.com/donate/">Donate</a>
-
-            </div>
-
-
-
-
-            <div>
-
-                <h3>This Club</h3>
-
-                <a href="/">Home</a>
-                <a href="/about">About</a>
-                <a href="/showcase">Projects</a>
-                <a href="/socsGuide">Join</a>
-
-            </div>
-
-
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+            <a href="/showcase">Projects</a>
+            <a href="/socsGuide">Join</a>
+          </div>
         </div>
+      </div>
 
+      <div class="footer-bottom">
+        <p>© 2026 Ashford School Hack Club. Built by students, for students.</p>
+      </div>
+    </footer>
 
-    </div>
-
-
-
-
-
-    <div class="footer-bottom">
-
-        <p>
-            © 2026 Ashford School Hack Club.
-            Built by students, for students.
-        </p>
-
-
-    </div>
-
-
-</footer>
-
-<script src="{{ url_for('static', filename='script.js') }}"></script>
-<script src="{{ url_for('static', filename='js/home.js') }}"></script>
-
-</body>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/home.js') }}"></script>
+  </body>
 </html>
