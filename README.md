@@ -30,7 +30,7 @@ Before you panic, please do not worry. The copied code is from my other project,
 
 In your terminal, run (you need to have Git and Python preinstalled):
 
-`git clone https://github.com/smartsparkcoding/hackclubclubwebsite`
+`git clone https://github.com/JacobNavaratne/hackclubclubwebsite`
 `cd ~/hackclubclubwebsite`
 `git pull`
 `python3 -m venv venv`
